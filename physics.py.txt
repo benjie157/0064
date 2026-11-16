@@ -1,4 +1,3 @@
-```python
 # COS 101 Assignment
 # Five Physics Formulas
 
@@ -31,12 +30,77 @@ def calculate_work(force, distance):
     return force * distance
 
 
-# Display results
+# Main program execution
 if __name__ == "__main__":
-    print("COS 101 Physics Formulas")
-    print("Speed:", calculate_speed(100, 20), "m/s")
-    print("Force:", calculate_force(10, 5), "N")
-    print("Density:", calculate_density(20, 4), "kg/m^3")
-    print("Weight:", calculate_weight(10), "N")
-    print("Work Done:", calculate_work(50, 3), "J")
-```
+    print("=== COS 101 Physics Formulas ===")
+
+    # 1. Speed Loop
+    while True:
+        print("\n--- 1. Speed Calculation ---")
+        try:
+            d = float(input("Enter distance (m): "))
+            t = float(input("Enter time (s): "))
+            print("Speed:", calculate_speed(d, t), "m/s")
+        except ValueError as e:
+            print("Error:", e)
+
+        choice = input("Do you want to continue using the Speed function? (yes/no): ").strip().lower()
+        if choice != 'yes':
+            break
+
+    # 2. Force Loop
+    while True:
+        print("\n--- 2. Force Calculation ---")
+        try:
+            m = float(input("Enter mass (kg): "))
+            a = float(input("Enter acceleration (m/s^2): "))
+            print("Force:", calculate_force(m, a), "N")
+        except ValueError:
+            print("Error: Please enter valid numbers.")
+
+        choice = input("Do you want to continue using the Force function? (yes/no): ").strip().lower()
+        if choice != 'yes':
+            break
+
+    # 3. Density Loop
+    while True:
+        print("\n--- 3. Density Calculation ---")
+        try:
+            m = float(input("Enter mass (kg): "))
+            v = float(input("Enter volume (m^3): "))
+            print("Density:", calculate_density(m, v), "kg/m^3")
+        except ValueError as e:
+            print("Error:", e)
+
+        choice = input("Do you want to continue using the Density function? (yes/no): ").strip().lower()
+        if choice != 'yes':
+            break
+
+    # 4. Weight Loop
+    while True:
+        print("\n--- 4. Weight Calculation ---")
+        try:
+            m = float(input("Enter mass (kg): "))
+            print("Weight:", calculate_weight(m), "N")
+        except ValueError:
+            print("Error: Please enter a valid number.")
+
+        choice = input("Do you want to continue using the Weight function? (yes/no): ").strip().lower()
+        if choice != 'yes':
+            break
+
+    # 5. Work Done Loop
+    while True:
+        print("\n--- 5. Work Done Calculation ---")
+        try:
+            f = float(input("Enter force (N): "))
+            d = float(input("Enter distance (m): "))
+            print("Work Done:", calculate_work(f, d), "J")
+        except ValueError:
+            print("Error: Please enter valid numbers.")
+
+        choice = input("Do you want to continue using the Work Done function? (yes/no): ").strip().lower()
+        if choice != 'yes':
+            break
+
+    print("\n All calculations completed. Exiting program!")
