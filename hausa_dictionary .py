@@ -1,4 +1,4 @@
-hausa_dictionary = {
+=hausa_dictionary = {
     "sannu": {
         "meaning": "Hello / Sorry (used as a general greeting or expression of sympathy)",
         "pronunciation": "SAHN-noo",
@@ -77,8 +77,9 @@ def start_dictionary():
                 print(f"'{user_input}' has been added to your dictionary!\n")
             else:
                 print()
+                
 
 
-# Run the program
+
 if __name__ == "__main__":
     start_dictionary()
